@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Untuk Afifatul Mufti, dari Abang</title>
+<meta name="claude:search" content="Halaman ucapan ulang tahun bergaya chat: karakter anime cowok berambut biru menyampaikan pesan seorang kakak untuk adik perempuannya lewat slide yang digeser. Di slide terakhir ada kolom balasan yang dikirim lewat WhatsApp. Mirip chat story atau kartu ucapan interaktif.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#E4EDFC; --bar:#F5F8FF; --ink:#1B2A4A; --muted:#566C95; --bubble:#FFFFFF;
+  --warm:#CFE0FF; --warm-ink:#14234A; --accent:#3F6FE0; --accent-ink:#FFFFFF; --line:#C3D5F2;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1730; --bar:#131F3D; --ink:#E8EEFF; --muted:#9FB2DA; --bubble:#1C2B52;
+    --warm:#2B4A8F; --warm-ink:#FFFFFF; --accent:#6C93F2; --accent-ink:#0E1730; --line:#27396B; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1730; --bar:#131F3D; --ink:#E8EEFF; --muted:#9FB2DA; --bubble:#1C2B52;
+  --warm:#2B4A8F; --warm-ink:#FFFFFF; --accent:#6C93F2; --accent-ink:#0E1730; --line:#27396B; color-scheme:dark;
+}
+html{height:100%;background:var(--bg);scroll-padding-top:env(safe-area-inset-top,0px)}
+body{height:100%;margin:0;background:var(--bg);color:var(--ink);font-family:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif}
+.app{height:100%;max-width:480px;margin:0 auto;display:flex;flex-direction:column;background:var(--bg)}
+.avatar{display:block;flex:none;border-radius:50%}
+.top{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--bar);border-bottom:1px solid var(--line)}
+.top .avatar{width:44px;height:44px}
+.name{font-weight:800;font-size:18px;line-height:1.2}
+.status{font-size:14px;color:var(--muted)}
+.track{flex:1;min-height:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;box-sizing:border-box;scroll-snap-align:start;overflow-y:auto;padding:20px 16px 24px}
+.chip{width:fit-content;margin:0 auto 18px;font-size:14px;font-weight:700;color:var(--muted);background:var(--bar);border-radius:999px;padding:5px 14px}
+.row{display:flex;gap:8px;align-items:flex-end;margin-bottom:10px;padding-left:40px}
+.row.last{padding-left:0}
+.row .avatar{width:32px;height:32px}
+.msg{max-width:80%;background:var(--bubble);padding:11px 15px;border-radius:20px 20px 20px 6px;font-size:17px;line-height:1.5;font-weight:500}
+.msg.warm{background:var(--warm);color:var(--warm-ink);font-weight:700}
+.row.sys{padding-left:0;justify-content:center;margin-top:18px}
+.row.sys .msg{background:transparent;color:var(--muted);font-size:14px;text-align:center;max-width:90%}
+.row.formrow{display:block;padding-left:40px}
+.reply{background:var(--bubble);border-radius:20px;padding:14px}
+.reply label{display:block;font-size:14px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.reply textarea{display:block;box-sizing:border-box;width:100%;min-height:110px;resize:vertical;font:inherit;font-size:16px;line-height:1.5;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:11px 13px}
+.reply textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wa{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:12px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:16px;text-decoration:none}
+.wa:active{transform:scale(.98)}
+.wa:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.row.pending{display:none}
+.pop{animation:pop .28s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
+.typing .msg{display:flex;gap:5px;padding:16px}
+.typing span{width:8px;height:8px;border-radius:50%;background:var(--muted);animation:blink 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}
+.typing span:nth-child(3){animation-delay:.3s}
+@keyframes blink{0%,60%,100%{opacity:.3}30%{opacity:1}}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:var(--bar);border-top:1px solid var(--line)}
+.dots{display:flex;gap:8px;align-items:center}
+.dot{position:relative;width:10px;height:10px;border:0;padding:0;border-radius:5px;background:var(--line);cursor:pointer;transition:width .2s,background .2s}
+.dot::after{content:"";position:absolute;inset:-14px -3px}
+.dot[aria-current="true"]{width:24px;background:var(--accent)}
+.next{font:inherit;font-weight:800;font-size:16px;min-height:44px;padding:0 22px;border:0;border-radius:999px;background:var(--accent);color:var(--accent-ink);cursor:pointer}
+.next:active{transform:scale(.97)}
+.next:focus-visible,.dot:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="abang" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="24" fill="#BFD6FF"/>
+    <path d="M36 27L43.5 9" stroke="#1B2A4A" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M37.5 23.5L44.5 26.5" stroke="#D9B44A" stroke-width="2" stroke-linecap="round"/>
+    <path d="M7 44c2-8 9-11 17-11s15 3 17 11a24 24 0 0 1-34 0z" fill="#1F2A4A"/>
+    <path d="M19.5 33.3L24 40.5l4.5-7.2z" fill="#E8EEFF"/>
+    <path d="M20.5 30h7v4c-2 1.6-5 1.6-7 0z" fill="#F4CDB4"/>
+    <path d="M12 27c-3-13 5-20 12.5-20S38 14 36 27z" fill="#14161F"/>
+    <ellipse cx="24" cy="25.5" rx="9.3" ry="10.3" fill="#FFE0CC"/>
+    <path d="M12.5 26c-1.2-9.5 4-16 12-16 8.200 0 12.500 6.500 11.300 16-1.600-5.500-4.200-8.500-8.200-9.500l-3 3.200-2.200-4.200c-4.200 1-7.800 4.300-9.900 10.500z" fill="#14161F"/>
+    <path d="M16 14.500q4.500-3.200 9.500-3" stroke="#4A6FD0" stroke-width="1" fill="none" stroke-linecap="round" opacity=".8"/>
+    <path d="M17.200 23.200l5-1.100M25.800 22.100l5 1.100" stroke="#14161F" stroke-width="1.200" stroke-linecap="round"/>
+    <ellipse cx="20" cy="26.800" rx="1.900" ry="2.600" fill="#3F6FE0"/>
+    <ellipse cx="28" cy="26.800" rx="1.900" ry="2.600" fill="#3F6FE0"/>
+    <ellipse cx="20" cy="27" rx="1.050" ry="1.800" fill="#14161F"/>
+    <ellipse cx="28" cy="27" rx="1.050" ry="1.800" fill="#14161F"/>
+    <circle cx="19.400" cy="25.900" r=".75" fill="#fff"/>
+    <circle cx="27.400" cy="25.900" r=".75" fill="#fff"/>
+    <path d="M22.400 31.800q1.800 1.200 3.600-.2" stroke="#B5654A" stroke-width="1.100" fill="none" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<div class="app">
+  <header class="top">
+    <svg class="avatar" role="img" aria-label="Ikon Abang"><use href="#abang"/></svg>
+    <div>
+      <div class="name">Abang</div>
+      <div class="status">pesan buat Teta</div>
+    </div>
+  </header>
+
+  <main class="track" id="track">
+    <section class="slide" aria-label="Pesan 1 dari 6">
+      <div class="chip">Selamat ulang tahun, Teta 🎂</div>
+      <div class="row"><div class="msg">Dek, ada beberapa hal yang ingin abang sampaikan buat Teta.</div></div>
+      <div class="row"><div class="msg">1. Teta adalah salah satu perempuan pertama yang hadir dan tumbuh bersama abang di keluarga ini.</div></div>
+      <div class="row"><div class="msg">2. Sekarang abang memang jauh, jadi abang nggak bisa selalu ada di dekat Teta seperti dulu.</div></div>
+      <div class="row"><div class="msg">3. Tapi jauhnya jarak bukan berarti abang berhenti memperhatikan dan menyayangi Teta.</div></div>
+      <div class="row last"><svg class="avatar" role="img" aria-label="Abang"><use href="#abang"/></svg><div class="msg warm">4. Abang tahu Teta masih suka malas-malasan, bahkan terkadang harus disuruh berkali-kali untuk melakukan sesuatu. 😅</div></div>
+    </section>
+
+    <section class="slide" aria-label="Pesan 2 dari 6">
+      <div class="chip">Soal tanggung jawab</div>
+      <div class="row"><div class="msg">5. Tapi, Dek, Teta nggak bisa terus-terusan bergantung pada orang lain.</div></div>
+      <div class="row"><div class="msg">6. Suatu hari nanti Teta akan punya tanggung jawab yang harus Teta selesaikan sendiri.</div></div>
+      <div class="row"><div class="msg">7. Belajarlah untuk menjadi anak yang rajin, bukan karena takut dimarahi, tetapi karena Teta sadar bahwa itu memang kewajibanmu.</div></div>
+      <div class="row last"><svg class="avatar" role="img" aria-label="Abang"><use href="#abang"/></svg><div class="msg warm">8. Jangan menunggu disuruh untuk melakukan hal-hal yang sebenarnya sudah Teta tahu harus dilakukan.</div></div>
+    </section>
+
+    <section class="slide" aria-label="Pesan 3 dari 6">
+      <div class="chip">Soal keluarga</div>
+      <div class="row"><div class="msg">9. Biasakan membantu Bunda, menghargai pengorbanan orang tua, dan menyayangi adik-adikmu.</div></div>
+      <div class="row"><div class="msg">10. Ingat, Bunda dan Ayah juga semakin hari semakin bertambah usia.</div></div>
+      <div class="row"><div class="msg">11. Abang ingin Teta tumbuh menjadi perempuan yang mandiri, kuat, dan bisa diandalkan.</div></div>
+      <div class="row last"><svg class="avatar" role="img" aria-label="Abang"><use href="#abang"/></svg><div class="msg warm">12. Jangan merasa bahwa Teta masih terlalu kecil untuk belajar bertanggung jawab.</div></div>
+    </section>
+
+    <section class="slide" aria-label="Pesan 4 dari 6">
+      <div class="chip">Terus belajar</div>
+      <div class="row"><div class="msg">13. Kesempatan untuk belajar dan memperbaiki diri selalu ada, selama Teta mau berusaha.</div></div>
+      <div class="row"><div class="msg">14. Kalau Teta melakukan kesalahan, jangan takut mengakuinya dan jangan malu untuk memperbaikinya.</div></div>
+      <div class="row"><div class="msg">15. Jangan mudah menyerah hanya karena sesuatu terasa sulit atau melelahkan.</div></div>
+      <div class="row last"><svg class="avatar" role="img" aria-label="Abang"><use href="#abang"/></svg><div class="msg warm">16. Abang mungkin nggak selalu bisa menemani, mengingatkan, atau membantumu secara langsung.</div></div>
+    </section>
+
+    <section class="slide" aria-label="Pesan 5 dari 6">
+      <div class="chip">Terakhir</div>
+      <div class="row"><div class="msg">17. Jadi, belajarlah menjaga diri dan mengatur kehidupanmu sendiri.</div></div>
+      <div class="row"><div class="msg">18. Abang nggak menuntut Teta menjadi sempurna, abang hanya ingin melihat Teta terus tumbuh menjadi lebih baik.</div></div>
+      <div class="row"><div class="msg">19. Suatu hari nanti, abang berharap ketika kita berkumpul kembali, abang bisa melihat banyak perubahan baik dalam diri Teta.</div></div>
+      <div class="row last"><svg class="avatar" role="img" aria-label="Abang"><use href="#abang"/></svg><div class="msg warm">20. Terakhir, jangan pernah merasa sendirian, karena sejauh apa pun abang pergi, Teta akan tetap menjadi adik perempuan yang selalu abang sayangi. 💙</div></div>
+      <div class="row sys"><div class="msg">Dari Abang, untuk Teta.</div></div>
+    </section>
+
+    <section class="slide" aria-label="Pesan 6 dari 6">
+      <div class="chip">Giliran Teta</div>
+      <div class="row last"><svg class="avatar" role="img" aria-label="Abang"><use href="#abang"/></svg><div class="msg warm">Kalau Teta mau bales, tulis aja di sini. Abang tunggu ya 💙</div></div>
+      <div class="row formrow"><div class="reply">
+        <label for="isi">Balasan buat Abang</label>
+        <textarea id="isi" placeholder="Tulis balasanmu di sini..."></textarea>
+        <a class="wa" id="wa" href="https://wa.me/6283124388971" target="_blank" rel="noopener">Kirim ke Abang lewat WhatsApp</a>
+      </div></div>
+      <div class="row sys"><div class="msg">Balasanmu dikirim lewat WhatsApp ke Abang.</div></div>
+    </section>
+  </main>
+
+  <nav class="nav" aria-label="Navigasi pesan">
+    <div class="dots">
+      <button class="dot" aria-label="Pesan 1" aria-current="true"></button>
+      <button class="dot" aria-label="Pesan 2"></button>
+      <button class="dot" aria-label="Pesan 3"></button>
+      <button class="dot" aria-label="Pesan 4"></button>
+      <button class="dot" aria-label="Pesan 5"></button>
+      <button class="dot" aria-label="Balasan"></button>
+    </div>
+    <button class="next" id="next">Lanjut</button>
+  </nav>
+</div>
+
+<script>
+(function(){
+  var track=document.getElementById('track');
+  var slides=[].slice.call(track.querySelectorAll('.slide'));
+  var dots=[].slice.call(document.querySelectorAll('.dot'));
+  var btn=document.getElementById('next');
+  var isi=document.getElementById('isi');
+  var wa=document.getElementById('wa');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var played={}, current=0, ticking=false;
+  var base='https://wa.me/6283124388971';
+
+  function updateWa(){
+    var t=isi.value.trim()||'Makasih ya, Abang 💙';
+    wa.href=base+'?text='+encodeURIComponent('Halo Abang, ini Teta. '+t);
+  }
+  isi.addEventListener('input',updateWa);
+  updateWa();
+
+  if(!reduce){
+    slides.forEach(function(s){
+      [].forEach.call(s.querySelectorAll('.row'),function(r){r.classList.add('pending');});
+    });
+  }
+
+  function typingRow(){
+    var r=document.createElement('div');
+    r.className='row typing';
+    r.innerHTML='<div class="msg" aria-hidden="true"><span></span><span></span><span></span></div>';
+    return r;
+  }
+
+  function play(i){
+    if(played[i]) return;
+    played[i]=true;
+    var s=slides[i];
+    var rows=[].slice.call(s.querySelectorAll('.row.pending'));
+    (function step(k){
+      if(k>=rows.length) return;
+      var t=typingRow();
+      rows[k].parentNode.insertBefore(t,rows[k]);
+      s.scrollTop=s.scrollHeight;
+      var wait=600+Math.min(rows[k].textContent.length*7,600);
+      setTimeout(function(){
+        t.remove();
+        rows[k].classList.remove('pending');
+        rows[k].classList.add('pop');
+        s.scrollTop=s.scrollHeight;
+        step(k+1);
+      },wait);
+    })(0);
+  }
+
+  function setCurrent(i){
+    current=i;
+    dots.forEach(function(d,k){
+      if(k===i) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current');
+    });
+    btn.textContent=(i===slides.length-1)?'Baca lagi dari awal':'Lanjut';
+    play(i);
+  }
+
+  function go(i){
+    track.scrollTo({left:i*track.clientWidth,behavior:reduce?'auto':'smooth'});
+  }
+
+  track.addEventListener('scroll',function(){
+    if(ticking) return;
+    ticking=true;
+    requestAnimationFrame(function(){
+      ticking=false;
+      var i=Math.round(track.scrollLeft/track.clientWidth);
+      if(i!==current && i>=0 && i<slides.length) setCurrent(i);
+    });
+  },{passive:true});
+
+  btn.addEventListener('click',function(){
+    go(current<slides.length-1?current+1:0);
+  });
+  dots.forEach(function(d,k){d.addEventListener('click',function(){go(k);});});
+  document.addEventListener('keydown',function(e){
+    if(e.target===isi) return;
+    if(e.key==='ArrowRight' && current<slides.length-1) go(current+1);
+    if(e.key==='ArrowLeft' && current>0) go(current-1);
+  });
+
+  setCurrent(0);
+})();
+</script>
+</body>
+</html>
